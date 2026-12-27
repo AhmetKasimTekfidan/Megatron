@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/AhmetKasimTekfidan/Megatron/releases/latest/download/Megatron.apk"><img src="gorseller/indir.png" width="312" alt="Megatron 1.4'ü indir (APK)"></a>
+  <a href="https://github.com/AhmetKasimTekfidan/Megatron/raw/main/Megatron.apk"><img src="gorseller/indir.png" width="312" alt="Megatron 1.4'ü indir (APK)"></a>
 </p>
 
 <p align="center">
@@ -91,7 +91,7 @@ Kediye basılı tutup kıpırdatmadan bırak ya da uygulamadaki **Menü** satır
 
 ## Kurulum
 
-1. Telefonunda bu sayfayı aç ve [Megatron.apk](https://github.com/AhmetKasimTekfidan/Megatron/releases/latest/download/Megatron.apk) dosyasını indir.
+1. Telefonunda bu sayfayı aç ve [Megatron.apk](https://github.com/AhmetKasimTekfidan/Megatron/raw/main/Megatron.apk) dosyasını indir.
 2. İnen dosyayı aç. Android "bilinmeyen uygulama yükleme" izni sorarsa izin ver, sonra **Yükle**'ye dokun.
 3. Megatron'u aç ve mavi düğmeye dokun: **Üstte görünme izni ver**. Açılan ekranda Megatron'u bul ve izni aç.
 4. Uygulamaya geri dön. Kedi ekrana gelir. Artık uygulamadan çıkabilirsin, Megatron ekranda kalır.

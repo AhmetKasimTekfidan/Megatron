@@ -19,33 +19,27 @@ Megatron, telefonunun ekranında yaşayan bir kedi. Başka bir uygulama açıkke
 
 ## Nasıl sevilir?
 
-<table>
-  <tr>
-    <td align="center" width="50%"><img src="gorseller/dokun.gif" width="260" alt="Kediye dokununca kedi mutlu oluyor ve kalp çıkıyor."><br><b>Dokun</b><br>Mutlu olur.</td>
-    <td align="center" width="50%"><img src="gorseller/uc-dokun.gif" width="260" alt="Üç kez dokununca kedi sırt üstü yuvarlanıyor."><br><b>Art arda 3 kez dokun</b><br>Sırt üstü yuvarlanır.</td>
-  </tr>
-  <tr>
-    <td align="center"><img src="gorseller/oksa.gif" width="260" alt="Parmak başının üstünde gezince kedi mırlıyor."><br><b>Parmağını üstünde gezdir</b><br>Başını okşarsan mırlar, karnını okşarsan yuvarlanır.</td>
-    <td align="center"><img src="gorseller/tasi.gif" width="260" alt="Basılı tutup sürükleyince kedi parmakla birlikte havaya kalkıyor, bırakınca atlıyor."><br><b>Basılı tut ve sürükle</b><br>Kucağına alırsın. Hızlı bırakırsan fırlar.</td>
-  </tr>
-</table>
+<p align="center">
+  <img src="gorseller/dokun.gif" width="260" alt="Dokun: kedi mutlu olur, üstünde kalp çıkar.">
+  <img src="gorseller/uc-dokun.gif" width="260" alt="Art arda 3 kez dokun: kedi sırt üstü yuvarlanır."><br>
+  <img src="gorseller/oksa.gif" width="260" alt="Parmağını üstünde gezdir: kedi mırlar.">
+  <img src="gorseller/tasi.gif" width="260" alt="Basılı tut ve sürükle: kedi parmağınla birlikte havaya kalkar.">
+</p>
 
-Basılı tutup **kıpırdatmadan** bırakırsan menü açılır.
+- **Okşama:** Başını okşarsan mırlar, karnını okşarsan yuvarlanır.
+- **Taşıma:** Sürüklerken hızlı bırakırsan fırlar.
+- **Menü:** Basılı tutup kıpırdatmadan bırakırsan [menü](#menü) açılır.
 
 ## Kendi kendine ne yapar?
 
-<table>
-  <tr>
-    <td align="center" width="33%"><img src="gorseller/yalanir.gif" width="240" alt="Kedi patisini yalıyor."><br>Yalanır</td>
-    <td align="center" width="33%"><img src="gorseller/gerinir.gif" width="240" alt="Kedi ön patilerini uzatıp geriniyor."><br>Gerinir</td>
-    <td align="center" width="33%"><img src="gorseller/uyur.gif" width="240" alt="Kedi kıvrılmış uyuyor."><br>Uyur</td>
-  </tr>
-  <tr>
-    <td align="center"><img src="gorseller/pati.gif" width="240" alt="Kedi pati atıyor ve hap diyor."><br>Pati atar</td>
-    <td align="center"><img src="gorseller/sirt.gif" width="240" alt="Kedi arkasını dönmüş oturuyor."><br>Arkasını döner</td>
-    <td align="center"><img src="gorseller/sarki.gif" width="240" alt="Kedi çalan şarkının adını ve sözünü söylüyor."><br>Şarkıya eşlik eder</td>
-  </tr>
-</table>
+<p align="center">
+  <img src="gorseller/yalanir.gif" width="260" alt="Yalanır: kedi patisini yalıyor.">
+  <img src="gorseller/gerinir.gif" width="260" alt="Gerinir: kedi ön patilerini uzatıp geriniyor.">
+  <img src="gorseller/uyur.gif" width="260" alt="Uyur: kedi kıvrılmış uyuyor.">
+  <img src="gorseller/pati.gif" width="260" alt="Pati atar: kedi patisini uzatıyor ve hap diyor.">
+  <img src="gorseller/sirt.gif" width="260" alt="Arkasını döner: kedi sırtı dönük oturuyor.">
+  <img src="gorseller/sarki.gif" width="260" alt="Şarkıya eşlik eder: kedi çalan şarkının adını ve sözünü söylüyor.">
+</p>
 
 - **Kelebek:** 4-8 dakikada bir ekrana mavi bir kelebek gelir, Megatron da peşine düşer.
 - **Karşılama:** Ekran 2 dakikadan uzun kapalı kaldıysa, telefonu açtığında "Hoş geldin!" diye yanına koşar.
@@ -53,37 +47,33 @@ Basılı tutup **kıpırdatmadan** bırakırsan menü açılır.
 
 ## Menü
 
-<table>
-  <tr>
-    <td width="300"><img src="gorseller/menu.png" width="280" alt="Megatron menüsünün çizimi: sev, uyut, uyandır, ne yapsın, boyut ve diğer seçenekler."></td>
-    <td>
-      <b>Ne yapsın?</b> Otursun, yatsın, gerinsin, koşsun, duvara tırmansın gibi hareketleri sen seçersin.<br><br>
-      <b>Boyut:</b> Küçük, Orta, Büyük, Kocaman.<br><br>
-      <b>Benle uğraşmasın:</b> Kendiliğinden yanına gelmez, seni karşılamaz.<br><br>
-      <b>Oyun modu:</b> Ekranın köşesine çekilip uyur, kelebek de gelmez.<br><br>
-      <b>Bir kedi daha:</b> Ekrana yeni bir kedi ekler.<br><br>
-      <b>Telefon açılınca başlat:</b> Telefon yeniden başlayınca kedi de gelir.<br><br>
-      <b>Hepsini kapat:</b> Bütün kediler gider. Bildirimdeki "Kapat" düğmesi de aynı işi yapar.
-    </td>
-  </tr>
-</table>
+Menüde bunlar var:
+
+- **Ne yapsın?** Otursun, yatsın, gerinsin, koşsun, duvara tırmansın gibi hareketleri sen seçersin.
+- **Boyut:** Küçük, Orta, Büyük, Kocaman.
+- **Benle uğraşmasın:** Kendiliğinden yanına gelmez, seni karşılamaz.
+- **Oyun modu:** Ekranın köşesine çekilip uyur, kelebek de gelmez.
+- **Bir kedi daha:** Ekrana yeni bir kedi ekler.
+- **Telefon açılınca başlat:** Telefon yeniden başlayınca kedi de gelir.
+- **Hepsini kapat:** Bütün kediler gider. Bildirimdeki "Kapat" düğmesi de aynı işi yapar.
+
+<p align="center">
+  <img src="gorseller/menu.png" width="280" alt="Megatron menüsünün çizimi: sev, uyut, uyandır, ne yapsın, boyut ve diğer seçenekler.">
+</p>
 
 ## Kurulum
 
-<table>
-  <tr>
-    <td>
-      <b>1.</b> Telefonunda bu sayfayı aç ve <a href="https://github.com/AhmetKasimTekfidan/Megatron/releases/latest/download/Megatron.apk">Megatron.apk</a> dosyasını indir.<br><br>
-      <b>2.</b> İnen dosyayı aç. Android "bilinmeyen uygulama yükleme" izni sorarsa izin ver, sonra <b>Yükle</b>'ye dokun.<br><br>
-      <b>3.</b> Megatron'u aç ve ilk düğmeye dokun: <b>1) Diğer uygulamaların üstünde görünme izni ver</b>. Açılan ekranda Megatron için izni aç.<br><br>
-      <b>4.</b> Uygulamaya geri dön. Kedi ekrana gelir. Artık uygulamadan çıkabilirsin, Megatron ekranda kalır.
-    </td>
-    <td width="300"><img src="gorseller/ana-ekran.png" width="280" alt="Megatron'un açılış ekranının çizimi, izin düğmesi işaretli."></td>
-  </tr>
-</table>
+1. Telefonunda bu sayfayı aç ve [Megatron.apk](https://github.com/AhmetKasimTekfidan/Megatron/releases/latest/download/Megatron.apk) dosyasını indir.
+2. İnen dosyayı aç. Android "bilinmeyen uygulama yükleme" izni sorarsa izin ver, sonra **Yükle**'ye dokun.
+3. Megatron'u aç ve ilk düğmeye dokun: **1) Diğer uygulamaların üstünde görünme izni ver**. Açılan ekranda Megatron'u bul ve izni aç.
+4. Uygulamaya geri dön. Kedi ekrana gelir. Artık uygulamadan çıkabilirsin, Megatron ekranda kalır.
 
 > [!IMPORTANT]
 > Android 13 ve üstü, mağaza dışından kurulan uygulamaların bazı izinlerini başta kapalı tutar. İzin düğmesi açılmıyorsa **Ayarlar → Uygulamalar → Megatron** sayfasına gir, sağ üstteki **⋮** menüsünden **Kısıtlanmış ayarlara izin ver**'i seç ve yeniden dene. Google bunu yalnızca güvendiğin uygulamalar için yapmanı öneriyor: [Google'ın açıklaması](https://support.google.com/android/answer/12623953?hl=tr).
+
+<p align="center">
+  <img src="gorseller/ana-ekran.png" width="280" alt="Megatron'un açılış ekranının çizimi. İzin düğmesi işaretli.">
+</p>
 
 ## İzinler
 
